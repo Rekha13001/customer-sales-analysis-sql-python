@@ -1,0 +1,6 @@
+order_id,order_date,customer_id,customer_name,product,category,quantity,price
+1,2024-01-01,C001,Rahul,Mobile,Electronics,1,15000
+2,2024-01-02,C002,Anita,Laptop,Electronics,1,55000
+3,2024-01-03,C001,Rahul,Headphones,Accessories,2,2000
+4,2024-01-05,C003,Suresh,Tablet,Electronics,1,25000
+5,2024-01-07,C002,Anita,Mouse,Accessories,1,800
